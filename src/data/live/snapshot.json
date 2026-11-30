@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-11-23T17:41:40.538Z",
+  "generatedAt": "2026-11-30T18:44:29.195Z",
   "series": {
     "mortgage30": {
-      "value": 7.28,
-      "asOf": "2026-11-19",
+      "value": 7.21,
+      "asOf": "2026-11-25",
       "label": "30-year fixed mortgage rate",
       "source": "Freddie Mac",
       "seriesId": "MORTGAGE30US",
       "url": "https://fred.stlouisfed.org/series/MORTGAGE30US"
     },
     "mortgage15": {
-      "value": 6.66,
-      "asOf": "2026-11-19",
+      "value": 6.54,
+      "asOf": "2026-11-25",
       "label": "15-year fixed mortgage rate",
       "source": "Freddie Mac",
       "seriesId": "MORTGAGE15US",
@@ -26,8 +26,8 @@
       "url": "https://fred.stlouisfed.org/series/CPIAUCSL"
     },
     "treasury10": {
-      "value": 5.04,
-      "asOf": "2026-11-19",
+      "value": 4.85,
+      "asOf": "2026-11-25",
       "label": "10-year Treasury yield",
       "source": "Board of Governors of the Federal Reserve System",
       "seriesId": "DGS10",
@@ -35,7 +35,7 @@
     },
     "savingsRate": {
       "value": 4.16,
-      "asOf": "2026-11-19",
+      "asOf": "2026-11-25",
       "label": "3-month Treasury bill rate",
       "source": "Board of Governors of the Federal Reserve System",
       "seriesId": "DTB3",
@@ -66,8 +66,8 @@
       "url": "https://fred.stlouisfed.org/series/TERMCBCCALLNS"
     },
     "gasPrice": {
-      "value": 3.805,
-      "asOf": "2026-11-16",
+      "value": 3.642,
+      "asOf": "2026-11-23",
       "label": "U.S. regular gasoline price, weekly average",
       "source": "U.S. Energy Information Administration",
       "seriesId": "GASREGW",
