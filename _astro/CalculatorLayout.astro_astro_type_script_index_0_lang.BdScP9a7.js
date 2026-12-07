@@ -1,0 +1,1 @@
+import"./islands-boot.D1sgXect.js";
