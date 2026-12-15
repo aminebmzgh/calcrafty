@@ -1,41 +1,41 @@
 {
-  "generatedAt": "2026-12-07T18:48:48.019Z",
+  "generatedAt": "2026-12-15T01:00:05.679Z",
   "series": {
     "mortgage30": {
-      "value": 7.21,
-      "asOf": "2026-12-03",
+      "value": 7.23,
+      "asOf": "2026-12-10",
       "label": "30-year fixed mortgage rate",
       "source": "Freddie Mac",
       "seriesId": "MORTGAGE30US",
       "url": "https://fred.stlouisfed.org/series/MORTGAGE30US"
     },
     "mortgage15": {
-      "value": 6.5,
-      "asOf": "2026-12-03",
+      "value": 6.51,
+      "asOf": "2026-12-10",
       "label": "15-year fixed mortgage rate",
       "source": "Freddie Mac",
       "seriesId": "MORTGAGE15US",
       "url": "https://fred.stlouisfed.org/series/MORTGAGE15US"
     },
     "cpiInflation": {
-      "value": 3.72,
-      "asOf": "2026-09-01",
+      "value": 3.73,
+      "asOf": "2026-11-01",
       "label": "CPI-U inflation, 12-month change",
       "source": "U.S. Bureau of Labor Statistics",
       "seriesId": "CPIAUCSL",
       "url": "https://fred.stlouisfed.org/series/CPIAUCSL"
     },
     "treasury10": {
-      "value": 5.08,
-      "asOf": "2026-12-03",
+      "value": 4.88,
+      "asOf": "2026-12-11",
       "label": "10-year Treasury yield",
       "source": "Board of Governors of the Federal Reserve System",
       "seriesId": "DGS10",
       "url": "https://fred.stlouisfed.org/series/DGS10"
     },
     "savingsRate": {
-      "value": 4.22,
-      "asOf": "2026-12-03",
+      "value": 4.26,
+      "asOf": "2026-12-11",
       "label": "3-month Treasury bill rate",
       "source": "Board of Governors of the Federal Reserve System",
       "seriesId": "DTB3",
@@ -66,8 +66,8 @@
       "url": "https://fred.stlouisfed.org/series/TERMCBCCALLNS"
     },
     "gasPrice": {
-      "value": 3.505,
-      "asOf": "2026-11-30",
+      "value": 3.464,
+      "asOf": "2026-12-07",
       "label": "U.S. regular gasoline price, weekly average",
       "source": "U.S. Energy Information Administration",
       "seriesId": "GASREGW",
@@ -76,8 +76,8 @@
       "per": "gallon"
     },
     "electricityPrice": {
-      "value": 0.19,
-      "asOf": "2026-10-01",
+      "value": 0.194,
+      "asOf": "2026-11-01",
       "label": "Average electricity price per kWh, U.S. city average",
       "source": "U.S. Bureau of Labor Statistics",
       "seriesId": "APU000072610",
